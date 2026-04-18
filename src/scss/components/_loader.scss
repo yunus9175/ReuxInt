@@ -1,0 +1,21 @@
+.loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+  height: 100%;
+  width: 100%;
+  min-height: 18rem;
+
+  img {
+    width: min(12rem, 40vw);
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08rem;
+  }
+}
